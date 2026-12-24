@@ -1,0 +1,7 @@
+{
+  "FullName": "Day Cycle Calibrator",
+  "Description": "Measures how long day and night really last on this server and gives the speed settings for the lengths you want",
+  "Version": 0.1,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}

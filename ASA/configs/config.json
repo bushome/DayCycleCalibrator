@@ -1,0 +1,6 @@
+{
+  "DaylightHours": 4.0,
+  "NightHours": 2.0,
+  "DaylightStart": "auto",
+  "DaylightEnd": "auto"
+}

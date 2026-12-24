@@ -1,0 +1,15 @@
+// DayCycleCalibrator - commented configuration. Same settings and values as config.json, which is
+// the only file the plugin reads. Comments are allowed there too.
+// Run DayCycleCalibrator.Reload (RCON, or the in-game console as an admin) to apply changes.
+// Nothing here changes the clock: these only shape the answer DayCycleCalibrator.Calibrate gives.
+{
+  // How long you want daylight and night to last, in real hours. Decimals are fine: 0.5 is 30
+  // minutes. Above 0.
+  "DaylightHours": 4.0,
+  "NightHours": 2.0,
+
+  // The in-game time daylight starts and ends. "auto" uses the map's own values. Set a time such as
+  // "05:15" only if the report shows the wrong ones.
+  "DaylightStart": "auto",
+  "DaylightEnd": "auto"
+}
