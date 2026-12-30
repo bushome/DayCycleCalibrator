@@ -18,8 +18,7 @@ The same settings give different day lengths on different maps, and the clock fo
 ticks. The plugin measures the real thing. It only reads the clock and never changes anything, so you can
 remove it once a map is dialed in.
 
-Status: version 1.4, first release. The measuring method was used to calibrate a live ASA cluster on 2026-12-24; this
-plugin has not been tested on a server yet.
+Status: version 1.4, first release. Its measuring method was used to calibrate a live ASA cluster on 2026-12-24.
 
 | Folder | Game | Server API (submodule) |
 |---|---|---|
